@@ -1,0 +1,69 @@
+/* Global Theme Variables */
+:root {
+  /* Light theme (default) */
+  --bg-color: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  --text-color: #0f172a;
+  --text-secondary: #64748b;
+  --primary-color: #0ea5e9;
+  --primary-dark: #0284c7;
+  --primary-rgb: 14, 165, 233;
+  --sidebar-bg: rgba(255, 255, 255, 0.95);
+  --message-bg: #f0f9ff;
+  --chip-bg: #bfdbfe;
+  --chip-hover: #93c5fd;
+  --border-color: #bfdbfe;
+  --border-hover: #93c5fd;
+  --hover-bg: #e0f2fe;
+  --input-bg: rgba(255, 255, 255, 0.9);
+  --input-section-bg: rgba(255, 255, 255, 0.95);
+  --conversation-bg: rgba(255, 255, 255, 0.8);
+  --active-bg: #dbeafe;
+  --shadow-color: rgba(14, 165, 233, 0.1);
+  --component-bg: #ffffff;
+  --error-color: #e53e3e;
+}
+
+[data-theme="dark"] {
+  --bg-color: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+  --text-color: #ffffff;
+  --text-secondary: #b0b0b0;
+  --primary-color: #ffffff;
+  --primary-dark: #cccccc;
+  --primary-rgb: 255, 255, 255;
+  --sidebar-bg: rgba(0, 0, 0, 0.95);
+  --message-bg: #2a2a2a;
+  --chip-bg: #2a2a2a;
+  --chip-hover: #404040;
+  --border-color: #404040;
+  --border-hover: #606060;
+  --hover-bg: #1a1a1a;
+  --input-bg: rgba(0, 0, 0, 0.9);
+  --input-section-bg: rgba(0, 0, 0, 0.95);
+  --conversation-bg: rgba(0, 0, 0, 0.8);
+  --active-bg: rgba(255, 255, 255, 0.1);
+  --shadow-color: rgba(255, 255, 255, 0.1);
+  --component-bg: #2d3748;
+  --error-color: #fc8181;
+}
+
+[data-theme="dark"] .top-nav {
+  background: linear-gradient(135deg, #000000 0%, #1a1a1a 100%);
+}
+
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
